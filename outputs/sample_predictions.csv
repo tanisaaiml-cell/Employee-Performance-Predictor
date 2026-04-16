@@ -1,0 +1,11 @@
+age,experience_years,salary,training_hours,projects_completed,attendance_rate,overtime_hours,job_satisfaction,work_life_balance,last_promotion_years,department,education_level,predicted_label
+42,15,76629,44,5,88,4,2,5,7,Engineering,High School,0
+28,14,140091,103,16,65,21,1,5,8,HR,PhD,1
+47,11,67979,45,5,65,30,5,6,3,Finance,Bachelor,0
+38,30,47398,54,7,59,55,6,5,8,Finance,Master,0
+52,25,51393,64,6,70,35,5,7,3,Engineering,Bachelor,0
+33,24,59186,93,12,76,59,2,8,10,HR,Master,0
+23,33,84057,84,3,71,54,3,8,3,Engineering,Bachelor,0
+35,34,73296,14,18,86,9,8,7,8,Engineering,Master,1
+44,7,57943,10,10,98,22,8,10,4,Engineering,PhD,0
+22,2,109054,21,8,92,7,6,4,1,Marketing,Bachelor,0
